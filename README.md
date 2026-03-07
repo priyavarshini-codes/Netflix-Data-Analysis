@@ -1,0 +1,75 @@
+# Netflix Data Analysis
+
+## Project Overview
+
+This project performs **Exploratory Data Analysis (EDA)** on the Netflix Movies and TV Shows dataset to understand trends in Netflix content. The analysis identifies patterns in movies vs TV shows, popular genres, top producing countries, and how Netflix content has grown over the years.
+
+## Dataset
+
+The dataset contains information about Netflix titles including:
+
+* Title
+* Type (Movie / TV Show)
+* Director
+* Cast
+* Country
+* Release Year
+* Genre
+* Description
+
+Total records: **8807**
+
+## Tools and Technologies
+
+The following tools and libraries were used:
+
+* Python
+* Pandas
+* Matplotlib
+* Seaborn
+* Google Colab
+
+## Analysis Performed
+
+The following analysis was conducted:
+
+* Data Cleaning and Handling Missing Values
+* Movies vs TV Shows Distribution
+* Top Countries Producing Netflix Content
+* Most Popular Genres
+* Content Release Trends Over the Years
+
+## Key Insights
+
+* Netflix has **more movies than TV shows**.
+* The **United States produces the highest number of titles**, followed by India.
+* **Drama and International Movies** are among the most common genres.
+* Netflix content production increased significantly **after 2015**.
+
+## Project Files
+
+* `netflix_analysis.ipynb` – Notebook containing the analysis and visualizations
+* `netflix_titles.csv` – Dataset used for analysis
+
+## How to Run the Project
+
+1. Clone the repository
+
+git clone https://github.com/priyavarshini-codes/Netflix-Data-Analysis.git
+
+2. Install required libraries
+
+pip install pandas matplotlib seaborn
+
+3. Open the notebook in **Google Colab** or **Jupyter Notebook** and run the cells.
+
+## Project Structure
+
+```
+Netflix-Data-Analysis
+│
+├── netflix_analysis.ipynb
+├── netflix_titles.csv
+└── README.md
+```
+
