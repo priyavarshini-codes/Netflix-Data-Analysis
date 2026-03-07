@@ -46,6 +46,19 @@ The following analysis was conducted:
 * **Drama and International Movies** are among the most common genres.
 * Netflix content production increased significantly **after 2015**.
 
+## Visualizations
+### Movies vs TV Shows Distribution
+![Movies vs TV Shows](images/movies_vs_tvshows.png)
+
+### Content Release Trend
+![Release Trend](images/release_trend.png)
+
+### Top Countries Producing Netflix Content
+![Top Countries](images/top_countries.png)
+
+### Top Genres on Netflix
+![Top Genres](images/top_genres.png)  
+
 ## Project Files
 
 * `netflix_analysis.ipynb` – Notebook containing the analysis and visualizations
