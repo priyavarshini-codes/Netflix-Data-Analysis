@@ -95,9 +95,12 @@ Netflix-Data-Analysis
 │
 ├── netflix_analysis.ipynb
 ├── netflix_titles.csv
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## Dataset Source
 
 Kaggle – Netflix Movies and TV Shows Dataset
+https://www.kaggle.com/datasets/shivamb/netflix-shows
+
