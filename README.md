@@ -3,6 +3,7 @@
 ## Project Overview
 
 This project performs **Exploratory Data Analysis (EDA)** on the Netflix Movies and TV Shows dataset to understand trends in Netflix content. The analysis identifies patterns in movies vs TV shows, popular genres, top producing countries, and how Netflix content has grown over the years.
+The goal of this project is to gain insights into how Netflix content has evolved and what type of content dominates the platform.
 
 ## Dataset
 
@@ -19,6 +20,11 @@ The dataset contains information about Netflix titles including:
 
 Total records: **8807**
 
+## Dataset Source
+
+Kaggle – Netflix Movies and TV Shows Dataset
+https://www.kaggle.com/datasets/shivamb/netflix-shows
+
 ## Tools and Technologies
 
 The following tools and libraries were used:
@@ -27,7 +33,7 @@ The following tools and libraries were used:
 * Pandas
 * Matplotlib
 * Seaborn
-* Google Colab
+* Google Colab / Jupyter Notebook
 
 ## Analysis Performed
 
@@ -69,6 +75,8 @@ The results also show that Netflix significantly increased content production af
 
 * `netflix_analysis.ipynb` – Notebook containing the analysis and visualizations
 * `netflix_titles.csv` – Dataset used for analysis
+* images/ – Folder containing generated visualizations
+* requirements.txt – Required Python libraries
 
 ## How to Run the Project
 
@@ -87,6 +95,9 @@ pip install pandas matplotlib seaborn
 ```
 Netflix-Data-Analysis
 │
+├── data
+│   └── netflix_titles.csv
+│
 ├── images
 │   ├── movies_vs_tvshows.png
 │   ├── release_trend.png
@@ -94,13 +105,6 @@ Netflix-Data-Analysis
 │   └── top_genres.png
 │
 ├── netflix_analysis.ipynb
-├── netflix_titles.csv
 ├── README.md
 └── requirements.txt
 ```
-
-## Dataset Source
-
-Kaggle – Netflix Movies and TV Shows Dataset
-https://www.kaggle.com/datasets/shivamb/netflix-shows
-
