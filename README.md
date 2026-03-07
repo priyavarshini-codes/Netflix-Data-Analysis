@@ -81,9 +81,17 @@ pip install pandas matplotlib seaborn
 ```
 Netflix-Data-Analysis
 │
+├── images
+│   ├── movies_vs_tvshows.png
+│   ├── release_trend.png
+│   ├── top_countries.png
+│   └── top_genres.png
+│
 ├── netflix_analysis.ipynb
 ├── netflix_titles.csv
 └── README.md
 ```
 
-Dataset Source: Kaggle – Netflix Movies and TV Shows Dataset
+## Dataset Source
+
+Kaggle – Netflix Movies and TV Shows Dataset
