@@ -59,6 +59,12 @@ The following analysis was conducted:
 ### Top Genres on Netflix
 ![Top Genres](images/top_genres.png)  
 
+## Conclusion
+
+This analysis provides insights into Netflix's content distribution and growth trends. 
+The platform focuses heavily on movies, with the United States and India being major contributors. 
+The results also show that Netflix significantly increased content production after 2015, reflecting the platform's rapid expansion.
+
 ## Project Files
 
 * `netflix_analysis.ipynb` – Notebook containing the analysis and visualizations
